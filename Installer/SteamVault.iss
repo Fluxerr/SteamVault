@@ -2,7 +2,7 @@
 ; SEE THE DOCUMENTATION FOR DETAILS ON CREATING INNO SETUP SCRIPT FILES!
 
 #define MyAppName "SteamVault"
-#define MyAppVersion "2.6.4"
+#define MyAppVersion "2.6.5"
 #define MyAppPublisher "SteamVault"
 #define MyAppURL "https://github.com/Fluxerr/SteamVault-Updater"
 #define MyAppExeName "SteamVault.exe"

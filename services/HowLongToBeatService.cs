@@ -24,7 +24,7 @@ namespace SteamVault.Services
 
         static HowLongToBeatService()
         {
-            HttpClient.DefaultRequestHeaders.Add("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) SteamVault/2.6.1");
+            HttpClient.DefaultRequestHeaders.Add("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) SteamVault/2.6.5");
             HttpClient.DefaultRequestHeaders.Add("Referer", "https://howlongtobeat.com/");
         }
 
